@@ -1,0 +1,56 @@
+#+title: TOCFL/HSK/BCC collated Mandarin Chinese word list
+Suppose a Mandarin learner is gradually increasing their vocabulary size, and has the following priorities:
+- Firstly, I want to beat the next level of the TOCFL or HSK as quickly as possible
+- Secondly, I always want to prioritize whichever TOCFL/HSK word is most frequently used, and therefore has the highest payoff in everyday life.
+This list contains 17,248 Mandarin vocabulary items grouped according to their usefulness in passing the TOCFL and HSK exams, and ranked within those groups by frequency.
+It combines the TOCFL levels and HSK levels into a single sequence, ensuring that you don't miss out on Taiwan-specific or mainland-specific vocabulary (e.g. it includes both 硬體 and 硬件 for "hardware"), or blind spots in one of the two lists.
+The purpose is not just to satisfy the test-obsessed learner hypothesized described above, but to produce a well-rounded, general-purpose list that can be fed to [[https://mortii.github.io/anki-morphs][AnkiMorphs]] and trusted to produce appropriate results.
+It should be useful to those who want to take either test, or don't know which test they might be taking down the line, and should bring the benefits of the human attention that went into those lists and which is lacking from a frequency list derived through statistical analysis of a corpus alone.
+
+The levels are as follows:
+| Level | Source    | additional vocabulary |
+|     1 | HSK 1     |                   301 |
+|     2 | HSK 2     |                   198 |
+|     3 | TOCFL 1   |                   136 |
+|     4 | TOCFL 2   |                   352 |
+|     5 | HSK 3     |                   280 |
+|     6 | TOCFL 3   |                   352 |
+|     7 | HSK 4     |                   724 |
+|     8 | TOCFL 4   |                   990 |
+|     9 | HSK 5     |                  1019 |
+|    10 | HSK 6     |                  1574 |
+|    11 | TOCFL 5   |                  1260 |
+|    12 | TOCFL 6   |                  3523 |
+|    13 | HSK 7/8/9 |                  2764 |
+|    14 | TOCFL 7   |                  3775 |
+| Total |           |                17,248 |
+
+The file =TOCFLHSKBCC.csv= includes the list with traditional and simplified in parallel.
+The file =zh-priority-TOCFLHSKBCC.csv= is formatted specifically to be used as a priority file for AnkiMorphs.
+It treats traditional and simplified variants as "inflections" of the same underlying lemma, meaning that you can set AnkiMorphs to lemma mode and it should assume that having seen one variant on a card indicates you are familiar with both, instead of acting as though you need to learn 沒有 and 没有 separately.
+
+* Sample
+#+begin_src csv
+繁體,簡体,rank,lvl,TOCFL級別,HSK級別,BCC rank
+第,第,1,01-HSK1,,1,2002074595
+的,的,2,01-HSK1,1,1,943370349
+了,了,3,01-HSK1,,1,255733044
+在,在,4,01-HSK1,1,1,197672850
+是,是,5,01-HSK1,1,1,171296602
+…
+零,零,299,01-HSK1,2,1,
+麵條兒,面条儿,300,01-HSK1,,1,
+有一點兒,有一点儿,301,01-HSK1,,1,
+就,就,302,02-HSK2,1,2,65012716
+著,着,303,02-HSK2,6,2,45143802
+等,等,304,02-HSK2,1,2,36263392
+…
+走人,走人,17245,14-TOCFL7,7,,
+尊榮,尊荣,17246,14-TOCFL7,7,,
+作詩,作诗,17247,14-TOCFL7,7,,
+坐姿,坐姿,17248,14-TOCFL7,7,,
+#+end_src
+* Sources
+- TOCFL words: National Academy for Educational Research 國家教育研究院, taken from [[https://github.com/nutchanonj/TOCFL_14425_vocab_list][nutchanonj/TOCFL_14425_vocab_list]]
+- HSK3.1 words: [[https://github.com/becky82/mteh/tree/main/sources/HSK3.1][becky82/mteh]]
+- Beijing Language and Culture University (BLCU) Corpus Center (BCC) frequency list: http://bcc.blcu.edu.cn/downloads/resources/BCC_LEX_Zh.zip
